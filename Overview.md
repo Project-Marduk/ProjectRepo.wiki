@@ -44,8 +44,8 @@ The roles for determining the scum master, product owner, and development team w
 **Steven, Seo, Tyler** - Development Team 
 ## Roles for Project Presentation (pending)
 
-**Traae** - Product Owner
+**Seo** - Product Owner
 
-**David** - Scrum Master
+**Traae** - Scrum Master
 
-**Steven, Seo, Tyler** - Development Team 
+**David, Steven, Tyler** - Development Team 
