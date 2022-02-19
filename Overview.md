@@ -23,8 +23,29 @@ The roles for determining the scum master, product owner, and development team w
 **David, Steven, Traae** - Development Team  
 ## Roles for Sprint 2
 
-**Tyler** - Product Owner
+**Steven** - Product Owner
 
-**Seo** - Scrum Master
+**Tyler** - Scrum Master
 
-**David, Steven, Traae** - Development Team 
+**David, Seo, Traae** - Development Team 
+## Roles for Sprint 4
+
+**David** - Product Owner
+
+**Steven** - Scrum Master
+
+**Traae, Seo, Tyer** - Development Team 
+## Roles for Sprint 2
+
+**Traae** - Product Owner
+
+**David** - Scrum Master
+
+**Steven, Seo, Tyler** - Development Team 
+## Roles for Sprint 5
+
+**Seo** - Product Owner
+
+**Traee** - Scrum Master
+
+**David, Steven, Tyler** - Development Team 
