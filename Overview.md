@@ -11,6 +11,9 @@ In this project we will be creating a user interface that can construct a UI Wir
 **Hyun Se Seo**
 
 **Steven Yerka**
+
+# Roles
+The roles for determining the scum master, product owner, and development team will be rotated based on what sprint we are in specifically. Roles were determined randomly in order to make it fair for everyone since this is a group project! Here you can find the roles everyone has for each sprint upcoming.
 ## Roles for Sprint 1
 
 **Tyler** - Product Owner
@@ -18,3 +21,10 @@ In this project we will be creating a user interface that can construct a UI Wir
 **Seo** - Scrum Master
 
 **David, Steven, Traae** - Development Team  
+## Roles for Sprint 2
+
+**Tyler** - Product Owner
+
+**Seo** - Scrum Master
+
+**David, Steven, Traae** - Development Team 
