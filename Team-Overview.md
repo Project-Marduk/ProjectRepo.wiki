@@ -47,3 +47,8 @@ The roles for determining the scum master, product owner, and development team w
 
 **David, Steven, Tyler** - Development Team 
 # Tracking Progress and Health of Endeavors
+During each sprint it will be highly important to track the progress and health of the endeavors. In order for our team to complete this we must have a daily scrum meeting. A daily scrum meeting will happen Wednesday evenings while two other meetings with certain people will happen on Friday afternoon and Saturday morning. The team all has difficult schedules to work around, but a team leader David, will be able to attend all meetings and let everyone know what is happening during each sprint and what everyone is working on.
+
+Tracking the progress of the endeavors can happen in our daily scrum meetings, but is can also be achieved by playing checkpoint go and progress poker which we plan to implement throughout the project. The team is also planning to make radar charts each sprint in order to show a visual representation of what is already done or in a steady state, and what really needs to be done or in a non steady state. 
+
+Not only is tracking the progress important, but also tracking the health of the endeavors is important. In order to track the health of the endeavors we have a discord chat in which everyone is posting their situations or problems that are occurring whether it be the project itself, other class work that has approached, actual lifestyle problems, or even team member conflicts. Essence will also play a major role in tracking the health of the endeavors during our meetings by letting people express how they are feeling about the project and what is going on.  
