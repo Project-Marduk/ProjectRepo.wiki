@@ -1,5 +1,3 @@
-Welcome to the Project-Marduk wiki!   
-# Project Description
 In this project we will be creating a user interface that can construct a UI Wireframe and IFML diagram with the vector drawing approach. Inside of these diagrams the user will be able to edit and view the diagram in real time. Associative diagrams can be made by a user and then save the diagram(s) to specific folders as they wish. The user will also have the option to export the diagram they have created as a PNG of SVG file. All of these functions can be provided on web and desktop UI's for any user to use at any time. 
 
 There will be a total of 4 sprints our team will iterate through. During each spring we will be following the scrum methodology and rotating the scrum master, product owner, and development team respectively. Our team has found strengths, weaknesses, and interests everyone wants to work on in this project so we have an idea of what everyone will be putting a majority of their time towards. 
