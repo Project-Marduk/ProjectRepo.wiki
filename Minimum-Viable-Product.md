@@ -1,0 +1,1 @@
+During this project we only have a set time to complete many tasks thus we must keep in mind a MVP. This is important to our team because we need to do enough to satisfy the stakeholder by making the project reliable, usable, functional, enjoyable, and having the features our stakeholder needs.  
