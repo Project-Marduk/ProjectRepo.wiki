@@ -46,3 +46,4 @@ The roles for determining the scum master, product owner, and development team w
 **Traae** - Scrum Master
 
 **David, Steven, Tyler** - Development Team 
+# Tracking Progress and Health of Endeavors
