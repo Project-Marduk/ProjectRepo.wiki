@@ -4,9 +4,9 @@
 To create diagrams for UI Wireframes and IFML Charts.
 This should (obviously) be easier for the user then creating them by hand.
 
-#### F = a Functional Requirement
+**F- = a Functional Requirement**
 
-#### N = a Non-Functional Requirement.
+**N- = a Non-Functional Requirement.**
 
 ### Frontend req.
 * N- The system will have a frontend UI on:
