@@ -4,4 +4,4 @@ The user needs to be able to run the program smoothly with no bugs in the system
 
 Not only do we need all of these select features, but we also need to make sure that the system is pleasing to the eye. In order to achieve this we will keep a simple color schema. The user needs to enjoy using they system, and if the user is being distracted by bright colors and fancy layouts the user may stray away from using our system and switch to another provider. The picture below will depict what we are trying to accomplish during this project
 
-![](https://github.com/Project-Marduk/ProjectRepo/blob/main/Images/Triangle.jpg)   
+![MVP Diagram](./Images/Triangle.jpg)   
