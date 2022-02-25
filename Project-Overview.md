@@ -7,4 +7,4 @@ Not only will we be using scrum, but we will also being using the essence langua
 # Documenting Project Requirements
 Requirements play a major role during software engineering and in order to make sure we reach each requirement properly we will be using use cases, and user stories. We have a google document or project board that we can efficiently document the requirements so everyone on the team is on the same page. Documenting these requirements will allow us to make sure our system is built the right way so the stakeholder is satisfied.
 
-![](https://github.com/Project-Marduk/ProjectRepo/blob/main/Images/user-stories-vs-use-cases-combine.png)
+![User Stories and Use Cases](./Images/user-stories-vs-use-cases-combine.png)
