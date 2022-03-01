@@ -3,7 +3,7 @@
 ### System Purpose
 To create diagrams for UI Wireframes and IFML Charts.
 This should (obviously) be easier for the user then creating them by hand. 
-We have a set of requirements which can be sub divided into functional and non-functional. Here you can see in depth descriptions of each requirement or click the wiki page [Requirements Chart](https://github.com/Project-Marduk/ProjectRepo/wiki/Requirements#requirements-chart) for condensed details.
+We have a set of requirements which can be sub divided into functional and non-functional. Here you can see in depth descriptions of each requirement or click the wiki page [Requirements Chart](https://github.com/Project-Marduk/ProjectRepo/wiki/Requirements-Chart) for condensed details.
 
 **F- = a Functional Requirement**
 
@@ -65,7 +65,6 @@ We have a set of requirements which can be sub divided into functional and non-f
 
 ***
 
-## Requirements Chart
 
 
 ## The Assignment:
